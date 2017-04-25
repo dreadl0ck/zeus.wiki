@@ -24,8 +24,9 @@ Field                 | Description
 *@zeus-deps*          | dependencies for the command
 *@zeus-outputs*       | output files of the command
 *@zeus-build-number*  | increase build number when this field is present
+*@zeus-async*         | detach script into background
 
-All header fields are optional.
+*All header fields are optional.*
 
 The contents between the 2nd and 3rd separator lines,
 are the manual text for the command.

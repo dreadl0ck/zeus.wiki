@@ -58,9 +58,12 @@ which could lead to enormous **super coding powers**!
 
 **CAUTION: Newer builds may break compatibility with previous ones, and require to remove or add certain config fields, or delete your zeus/data.yml. Breaking changes will be announced here, so have a look after updating your build. Feel free to contact me by mail if something is not working.**
 
-A sneak preview of the dark mode, running in the ZEUS project directory:
+See ZEUS in action:
 
-![alt text](https://github.com/dreadl0ck/zeus/blob/master/wiki/docs/zeus.gif "ZEUS Preview")
+<p align="center">
+<a href="https://asciinema.org/a/axwqr0yto01xtxj7wjri39vsk" target="_blank">
+<img src="https://github.com/dreadl0ck/zeus/blob/master/files/zeus.jpg" /></a>
+</p>
 
 The Dark Mode does not work in terminals with a black background, because it contains black text colors.
 I recommend using the solarized dark terminal theme, if you want to use the dark mode.
